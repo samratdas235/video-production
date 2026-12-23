@@ -1,0 +1,32 @@
+{
+  "name": "cartoon-short-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cartoon 3D story short engine (Remotion + Three.js + React Three Fiber + Python audio/QA)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts BridgeShort out/bridge/video.mp4 --codec h264 --crf 16 --scale 1.3333",
+    "stills": "node scripts/bridge-stills.mjs out/bridge/test_ 100,400 0.5",
+    "stills:station": "node scripts/bridge-stills.mjs out/station/test_ 0,95,210,300,415,495,610,745,920,1010,1110,1235 0.5 StationShort",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.290",
+    "@remotion/cli": "4.0.290",
+    "@remotion/renderer": "4.0.290",
+    "@remotion/three": "4.0.290",
+    "postprocessing": "6.37.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "4.0.290",
+    "three": "0.175.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "0.175.0",
+    "typescript": "^5.8.2"
+  }
+}

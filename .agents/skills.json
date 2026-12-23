@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "path": "skills",
+      "include_only": ["claude-animated-shorts"]
+    },
+    {
+      "path": "skills/threejs-skills/skills"
+    },
+    {
+      "path": "skills/claude-video/skills"
+    },
+    {
+      "path": "skills/rea-video/skills"
+    },
+    {
+      "path": "skills/cinematic-skills/skills"
+    },
+    {
+      "path": "skills/anthropics-skills/skills"
+    }
+  ]
+}

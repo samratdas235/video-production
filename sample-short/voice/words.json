@@ -1,0 +1,987 @@
+{
+  "duration": 59.728,
+  "beats": {
+    "hook": {
+      "start": 0.15,
+      "end": 6.942,
+      "pad_end": 7.292
+    },
+    "setting": {
+      "start": 7.292,
+      "end": 14.444,
+      "pad_end": 14.694
+    },
+    "esc1": {
+      "start": 14.694,
+      "end": 19.446,
+      "pad_end": 19.646
+    },
+    "esc2": {
+      "start": 19.646,
+      "end": 22.43,
+      "pad_end": 22.63
+    },
+    "snap": {
+      "start": 22.63,
+      "end": 26.47,
+      "pad_end": 26.75
+    },
+    "deadpan1": {
+      "start": 26.75,
+      "end": 30.854,
+      "pad_end": 31.074
+    },
+    "deadpan2": {
+      "start": 31.074,
+      "end": 33.522,
+      "pad_end": 33.822
+    },
+    "explain1": {
+      "start": 33.822,
+      "end": 46.038,
+      "pad_end": 46.318
+    },
+    "fix": {
+      "start": 46.318,
+      "end": 50.374,
+      "pad_end": 50.854
+    },
+    "twist": {
+      "start": 50.854,
+      "end": 59.278,
+      "pad_end": 59.728
+    }
+  },
+  "words": [
+    {
+      "w": "In",
+      "s": 0.25,
+      "e": 0.43,
+      "beat": "hook"
+    },
+    {
+      "w": "September 2013",
+      "s": 0.442,
+      "e": 2.089,
+      "beat": "hook"
+    },
+    {
+      "w": "a",
+      "s": 2.353,
+      "e": 2.377,
+      "beat": "hook"
+    },
+    {
+      "w": "brand-new",
+      "s": 2.389,
+      "e": 2.81,
+      "beat": "hook"
+    },
+    {
+      "w": "London",
+      "s": 2.822,
+      "e": 3.111,
+      "beat": "hook"
+    },
+    {
+      "w": "skyscraper",
+      "s": 3.123,
+      "e": 3.82,
+      "beat": "hook"
+    },
+    {
+      "w": "quietly",
+      "s": 3.832,
+      "e": 4.325,
+      "beat": "hook"
+    },
+    {
+      "w": "melted",
+      "s": 4.337,
+      "e": 4.673,
+      "beat": "hook"
+    },
+    {
+      "w": "a",
+      "s": 4.685,
+      "e": 4.745,
+      "beat": "hook"
+    },
+    {
+      "w": "luxury",
+      "s": 4.757,
+      "e": 5.178,
+      "beat": "hook"
+    },
+    {
+      "w": "car",
+      "s": 5.19,
+      "e": 5.502,
+      "beat": "hook"
+    },
+    {
+      "w": "parked",
+      "s": 5.514,
+      "e": 5.791,
+      "beat": "hook"
+    },
+    {
+      "w": "across",
+      "s": 5.803,
+      "e": 6.127,
+      "beat": "hook"
+    },
+    {
+      "w": "the",
+      "s": 6.139,
+      "e": 6.212,
+      "beat": "hook"
+    },
+    {
+      "w": "street",
+      "s": 6.224,
+      "e": 6.596,
+      "beat": "hook"
+    },
+    {
+      "w": "Twenty Fenchurch Street",
+      "s": 7.392,
+      "e": 8.462,
+      "beat": "setting"
+    },
+    {
+      "w": "nicknamed",
+      "s": 8.774,
+      "e": 9.147,
+      "beat": "setting"
+    },
+    {
+      "w": "the",
+      "s": 9.159,
+      "e": 9.243,
+      "beat": "setting"
+    },
+    {
+      "w": "Walkie-Talkie",
+      "s": 9.255,
+      "e": 10.036,
+      "beat": "setting"
+    },
+    {
+      "w": "rose",
+      "s": 10.265,
+      "e": 10.541,
+      "beat": "setting"
+    },
+    {
+      "w": "thirty-seven",
+      "s": 10.553,
+      "e": 11.13,
+      "beat": "setting"
+    },
+    {
+      "w": "storeys",
+      "s": 11.142,
+      "e": 11.539,
+      "beat": "setting"
+    },
+    {
+      "w": "above",
+      "s": 11.551,
+      "e": 11.875,
+      "beat": "setting"
+    },
+    {
+      "w": "London",
+      "s": 11.887,
+      "e": 12.224,
+      "beat": "setting"
+    },
+    {
+      "w": "with",
+      "s": 12.248,
+      "e": 12.38,
+      "beat": "setting"
+    },
+    {
+      "w": "a",
+      "s": 12.392,
+      "e": 12.44,
+      "beat": "setting"
+    },
+    {
+      "w": "sweeping",
+      "s": 12.452,
+      "e": 12.933,
+      "beat": "setting"
+    },
+    {
+      "w": "wall",
+      "s": 12.945,
+      "e": 13.161,
+      "beat": "setting"
+    },
+    {
+      "w": "of",
+      "s": 13.173,
+      "e": 13.257,
+      "beat": "setting"
+    },
+    {
+      "w": "curved",
+      "s": 13.269,
+      "e": 13.582,
+      "beat": "setting"
+    },
+    {
+      "w": "glass",
+      "s": 13.594,
+      "e": 14.087,
+      "beat": "setting"
+    },
+    {
+      "w": "At",
+      "s": 14.794,
+      "e": 14.998,
+      "beat": "esc1"
+    },
+    {
+      "w": "noon",
+      "s": 15.01,
+      "e": 15.299,
+      "beat": "esc1"
+    },
+    {
+      "w": "sunlight",
+      "s": 15.539,
+      "e": 15.936,
+      "beat": "esc1"
+    },
+    {
+      "w": "hit",
+      "s": 15.948,
+      "e": 16.092,
+      "beat": "esc1"
+    },
+    {
+      "w": "that",
+      "s": 16.104,
+      "e": 16.224,
+      "beat": "esc1"
+    },
+    {
+      "w": "curve",
+      "s": 16.236,
+      "e": 16.597,
+      "beat": "esc1"
+    },
+    {
+      "w": "First",
+      "s": 16.944,
+      "e": 17.46,
+      "beat": "esc1"
+    },
+    {
+      "w": "shop",
+      "s": 17.629,
+      "e": 17.845,
+      "beat": "esc1"
+    },
+    {
+      "w": "doormats",
+      "s": 17.857,
+      "e": 18.326,
+      "beat": "esc1"
+    },
+    {
+      "w": "started",
+      "s": 18.338,
+      "e": 18.65,
+      "beat": "esc1"
+    },
+    {
+      "w": "smoking",
+      "s": 18.662,
+      "e": 19.095,
+      "beat": "esc1"
+    },
+    {
+      "w": "Then",
+      "s": 19.746,
+      "e": 19.974,
+      "beat": "esc2"
+    },
+    {
+      "w": "a",
+      "s": 19.986,
+      "e": 20.022,
+      "beat": "esc2"
+    },
+    {
+      "w": "reporter",
+      "s": 20.034,
+      "e": 20.527,
+      "beat": "esc2"
+    },
+    {
+      "w": "fried",
+      "s": 20.539,
+      "e": 20.792,
+      "beat": "esc2"
+    },
+    {
+      "w": "an",
+      "s": 20.804,
+      "e": 20.912,
+      "beat": "esc2"
+    },
+    {
+      "w": "egg",
+      "s": 20.936,
+      "e": 21.2,
+      "beat": "esc2"
+    },
+    {
+      "w": "right",
+      "s": 21.212,
+      "e": 21.429,
+      "beat": "esc2"
+    },
+    {
+      "w": "on",
+      "s": 21.441,
+      "e": 21.525,
+      "beat": "esc2"
+    },
+    {
+      "w": "the",
+      "s": 21.537,
+      "e": 21.597,
+      "beat": "esc2"
+    },
+    {
+      "w": "pavement",
+      "s": 21.609,
+      "e": 22.066,
+      "beat": "esc2"
+    },
+    {
+      "w": "And",
+      "s": 22.73,
+      "e": 22.922,
+      "beat": "snap"
+    },
+    {
+      "w": "a",
+      "s": 22.934,
+      "e": 22.994,
+      "beat": "snap"
+    },
+    {
+      "w": "parked",
+      "s": 23.006,
+      "e": 23.295,
+      "beat": "snap"
+    },
+    {
+      "w": "Jaguar's",
+      "s": 23.307,
+      "e": 23.764,
+      "beat": "snap"
+    },
+    {
+      "w": "wing",
+      "s": 23.776,
+      "e": 24.004,
+      "beat": "snap"
+    },
+    {
+      "w": "mirror",
+      "s": 24.016,
+      "e": 24.341,
+      "beat": "snap"
+    },
+    {
+      "w": "literally",
+      "s": 24.353,
+      "e": 24.749,
+      "beat": "snap"
+    },
+    {
+      "w": "sagged",
+      "s": 24.761,
+      "e": 25.134,
+      "beat": "snap"
+    },
+    {
+      "w": "like",
+      "s": 25.146,
+      "e": 25.314,
+      "beat": "snap"
+    },
+    {
+      "w": "warm",
+      "s": 25.326,
+      "e": 25.591,
+      "beat": "snap"
+    },
+    {
+      "w": "wax",
+      "s": 25.603,
+      "e": 26.107,
+      "beat": "snap"
+    },
+    {
+      "w": "Luckily",
+      "s": 26.85,
+      "e": 27.367,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "the",
+      "s": 27.415,
+      "e": 27.511,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "developers",
+      "s": 27.523,
+      "e": 28.076,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "paid",
+      "s": 28.088,
+      "e": 28.352,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "the",
+      "s": 28.364,
+      "e": 28.412,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "nine-hundred-forty-six-pound",
+      "s": 28.424,
+      "e": 29.879,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "repair",
+      "s": 29.891,
+      "e": 30.227,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "bill",
+      "s": 30.239,
+      "e": 30.504,
+      "beat": "deadpan1"
+    },
+    {
+      "w": "Unluckily",
+      "s": 31.174,
+      "e": 31.811,
+      "beat": "deadpan2"
+    },
+    {
+      "w": "they",
+      "s": 31.955,
+      "e": 32.039,
+      "beat": "deadpan2"
+    },
+    {
+      "w": "couldn't",
+      "s": 32.051,
+      "e": 32.328,
+      "beat": "deadpan2"
+    },
+    {
+      "w": "turn",
+      "s": 32.34,
+      "e": 32.568,
+      "beat": "deadpan2"
+    },
+    {
+      "w": "off",
+      "s": 32.58,
+      "e": 32.712,
+      "beat": "deadpan2"
+    },
+    {
+      "w": "the",
+      "s": 32.724,
+      "e": 32.797,
+      "beat": "deadpan2"
+    },
+    {
+      "w": "sun.",
+      "s": 32.809,
+      "e": 33.157,
+      "beat": "deadpan2"
+    },
+    {
+      "w": "A",
+      "s": 33.922,
+      "e": 34.066,
+      "beat": "explain1"
+    },
+    {
+      "w": "flat",
+      "s": 34.078,
+      "e": 34.355,
+      "beat": "explain1"
+    },
+    {
+      "w": "window",
+      "s": 34.367,
+      "e": 34.631,
+      "beat": "explain1"
+    },
+    {
+      "w": "bounces",
+      "s": 34.643,
+      "e": 35.016,
+      "beat": "explain1"
+    },
+    {
+      "w": "light",
+      "s": 35.028,
+      "e": 35.22,
+      "beat": "explain1"
+    },
+    {
+      "w": "straight",
+      "s": 35.232,
+      "e": 35.509,
+      "beat": "explain1"
+    },
+    {
+      "w": "back",
+      "s": 35.521,
+      "e": 35.857,
+      "beat": "explain1"
+    },
+    {
+      "w": "But",
+      "s": 36.204,
+      "e": 36.372,
+      "beat": "explain1"
+    },
+    {
+      "w": "a",
+      "s": 36.384,
+      "e": 36.432,
+      "beat": "explain1"
+    },
+    {
+      "w": "concave",
+      "s": 36.444,
+      "e": 36.901,
+      "beat": "explain1"
+    },
+    {
+      "w": "curve",
+      "s": 36.913,
+      "e": 37.237,
+      "beat": "explain1"
+    },
+    {
+      "w": "bends",
+      "s": 37.249,
+      "e": 37.562,
+      "beat": "explain1"
+    },
+    {
+      "w": "every",
+      "s": 37.574,
+      "e": 37.826,
+      "beat": "explain1"
+    },
+    {
+      "w": "ray",
+      "s": 37.838,
+      "e": 38.151,
+      "beat": "explain1"
+    },
+    {
+      "w": "inward",
+      "s": 38.175,
+      "e": 38.499,
+      "beat": "explain1"
+    },
+    {
+      "w": "toward",
+      "s": 38.511,
+      "e": 38.776,
+      "beat": "explain1"
+    },
+    {
+      "w": "one",
+      "s": 38.788,
+      "e": 39.016,
+      "beat": "explain1"
+    },
+    {
+      "w": "tiny",
+      "s": 39.028,
+      "e": 39.341,
+      "beat": "explain1"
+    },
+    {
+      "w": "spot",
+      "s": 39.353,
+      "e": 39.713,
+      "beat": "explain1"
+    },
+    {
+      "w": "just",
+      "s": 40.026,
+      "e": 40.218,
+      "beat": "explain1"
+    },
+    {
+      "w": "like",
+      "s": 40.23,
+      "e": 40.35,
+      "beat": "explain1"
+    },
+    {
+      "w": "a",
+      "s": 40.362,
+      "e": 40.41,
+      "beat": "explain1"
+    },
+    {
+      "w": "kid",
+      "s": 40.422,
+      "e": 40.615,
+      "beat": "explain1"
+    },
+    {
+      "w": "holding",
+      "s": 40.627,
+      "e": 40.963,
+      "beat": "explain1"
+    },
+    {
+      "w": "a",
+      "s": 40.975,
+      "e": 41.011,
+      "beat": "explain1"
+    },
+    {
+      "w": "magnifying",
+      "s": 41.023,
+      "e": 41.697,
+      "beat": "explain1"
+    },
+    {
+      "w": "glass",
+      "s": 41.709,
+      "e": 42.069,
+      "beat": "explain1"
+    },
+    {
+      "w": "over",
+      "s": 42.081,
+      "e": 42.225,
+      "beat": "explain1"
+    },
+    {
+      "w": "the",
+      "s": 42.237,
+      "e": 42.297,
+      "beat": "explain1"
+    },
+    {
+      "w": "sidewalk",
+      "s": 42.309,
+      "e": 42.922,
+      "beat": "explain1"
+    },
+    {
+      "w": "heating",
+      "s": 43.319,
+      "e": 43.511,
+      "beat": "explain1"
+    },
+    {
+      "w": "the",
+      "s": 43.523,
+      "e": 43.596,
+      "beat": "explain1"
+    },
+    {
+      "w": "street",
+      "s": 43.608,
+      "e": 43.932,
+      "beat": "explain1"
+    },
+    {
+      "w": "to",
+      "s": 43.944,
+      "e": 44.016,
+      "beat": "explain1"
+    },
+    {
+      "w": "seventy-two",
+      "s": 44.028,
+      "e": 44.641,
+      "beat": "explain1"
+    },
+    {
+      "w": "degrees",
+      "s": 44.653,
+      "e": 45.05,
+      "beat": "explain1"
+    },
+    {
+      "w": "Celsius",
+      "s": 45.062,
+      "e": 45.687,
+      "beat": "explain1"
+    },
+    {
+      "w": "So",
+      "s": 46.418,
+      "e": 46.694,
+      "beat": "fix"
+    },
+    {
+      "w": "engineers",
+      "s": 46.706,
+      "e": 47.103,
+      "beat": "fix"
+    },
+    {
+      "w": "bolted",
+      "s": 47.115,
+      "e": 47.428,
+      "beat": "fix"
+    },
+    {
+      "w": "giant",
+      "s": 47.44,
+      "e": 47.764,
+      "beat": "fix"
+    },
+    {
+      "w": "aluminum",
+      "s": 47.776,
+      "e": 48.161,
+      "beat": "fix"
+    },
+    {
+      "w": "shades",
+      "s": 48.173,
+      "e": 48.449,
+      "beat": "fix"
+    },
+    {
+      "w": "across",
+      "s": 48.461,
+      "e": 48.822,
+      "beat": "fix"
+    },
+    {
+      "w": "the",
+      "s": 48.834,
+      "e": 48.93,
+      "beat": "fix"
+    },
+    {
+      "w": "glass",
+      "s": 48.942,
+      "e": 49.279,
+      "beat": "fix"
+    },
+    {
+      "w": "to",
+      "s": 49.291,
+      "e": 49.375,
+      "beat": "fix"
+    },
+    {
+      "w": "break",
+      "s": 49.387,
+      "e": 49.603,
+      "beat": "fix"
+    },
+    {
+      "w": "the",
+      "s": 49.615,
+      "e": 49.687,
+      "beat": "fix"
+    },
+    {
+      "w": "beam",
+      "s": 49.699,
+      "e": 50.012,
+      "beat": "fix"
+    },
+    {
+      "w": "It",
+      "s": 50.954,
+      "e": 51.122,
+      "beat": "twist"
+    },
+    {
+      "w": "wasn't",
+      "s": 51.134,
+      "e": 51.399,
+      "beat": "twist"
+    },
+    {
+      "w": "even",
+      "s": 51.411,
+      "e": 51.615,
+      "beat": "twist"
+    },
+    {
+      "w": "the",
+      "s": 51.627,
+      "e": 51.699,
+      "beat": "twist"
+    },
+    {
+      "w": "first",
+      "s": 51.711,
+      "e": 52.036,
+      "beat": "twist"
+    },
+    {
+      "w": "time",
+      "s": 52.048,
+      "e": 52.372,
+      "beat": "twist"
+    },
+    {
+      "w": "Four",
+      "s": 52.719,
+      "e": 52.923,
+      "beat": "twist"
+    },
+    {
+      "w": "years",
+      "s": 52.935,
+      "e": 53.176,
+      "beat": "twist"
+    },
+    {
+      "w": "earlier",
+      "s": 53.188,
+      "e": 53.608,
+      "beat": "twist"
+    },
+    {
+      "w": "the",
+      "s": 53.837,
+      "e": 53.909,
+      "beat": "twist"
+    },
+    {
+      "w": "exact",
+      "s": 53.921,
+      "e": 54.317,
+      "beat": "twist"
+    },
+    {
+      "w": "same",
+      "s": 54.329,
+      "e": 54.57,
+      "beat": "twist"
+    },
+    {
+      "w": "architect",
+      "s": 54.606,
+      "e": 55.087,
+      "beat": "twist"
+    },
+    {
+      "w": "built",
+      "s": 55.099,
+      "e": 55.315,
+      "beat": "twist"
+    },
+    {
+      "w": "a",
+      "s": 55.327,
+      "e": 55.363,
+      "beat": "twist"
+    },
+    {
+      "w": "curved",
+      "s": 55.375,
+      "e": 55.712,
+      "beat": "twist"
+    },
+    {
+      "w": "hotel",
+      "s": 55.724,
+      "e": 56.156,
+      "beat": "twist"
+    },
+    {
+      "w": "in",
+      "s": 56.168,
+      "e": 56.265,
+      "beat": "twist"
+    },
+    {
+      "w": "Las",
+      "s": 56.277,
+      "e": 56.529,
+      "beat": "twist"
+    },
+    {
+      "w": "Vegas",
+      "s": 56.541,
+      "e": 57.058,
+      "beat": "twist"
+    },
+    {
+      "w": "that",
+      "s": 57.262,
+      "e": 57.382,
+      "beat": "twist"
+    },
+    {
+      "w": "singed",
+      "s": 57.394,
+      "e": 57.731,
+      "beat": "twist"
+    },
+    {
+      "w": "swimmers'",
+      "s": 57.743,
+      "e": 58.152,
+      "beat": "twist"
+    },
+    {
+      "w": "hair",
+      "s": 58.164,
+      "e": 58.368,
+      "beat": "twist"
+    },
+    {
+      "w": "by",
+      "s": 58.38,
+      "e": 58.488,
+      "beat": "twist"
+    },
+    {
+      "w": "the",
+      "s": 58.5,
+      "e": 58.584,
+      "beat": "twist"
+    },
+    {
+      "w": "pool",
+      "s": 58.596,
+      "e": 58.933,
+      "beat": "twist"
+    }
+  ]
+}

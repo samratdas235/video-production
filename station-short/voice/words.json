@@ -1,0 +1,1097 @@
+{
+  "fps": 30,
+  "duration": 42.109375,
+  "totalFrames": 1264,
+  "silenceDrop": {
+    "start": 32.431,
+    "end": 33.149,
+    "startFrame": 973,
+    "endFrame": 994
+  },
+  "phrases": [
+    {
+      "index": 1,
+      "beat": "hook",
+      "text": "Somewhere between two stations…",
+      "start": 0.02,
+      "end": 2.064,
+      "startFrame": 1,
+      "endFrame": 62,
+      "pauseAfter": 0.591
+    },
+    {
+      "index": 2,
+      "beat": "hook",
+      "text": "I met a stranger",
+      "start": 2.655,
+      "end": 3.734,
+      "startFrame": 80,
+      "endFrame": 112,
+      "pauseAfter": 0.181
+    },
+    {
+      "index": 3,
+      "beat": "hook",
+      "text": "who felt strangely like a memory.",
+      "start": 3.915,
+      "end": 5.748,
+      "startFrame": 117,
+      "endFrame": 172,
+      "pauseAfter": 0.694
+    },
+    {
+      "index": 4,
+      "beat": "fruit",
+      "text": "She sold baskets of fruit.",
+      "start": 6.442,
+      "end": 8.005,
+      "startFrame": 193,
+      "endFrame": 240,
+      "pauseAfter": 0.662
+    },
+    {
+      "index": 5,
+      "beat": "fruit",
+      "text": "I bought nothing…",
+      "start": 8.667,
+      "end": 9.448,
+      "startFrame": 260,
+      "endFrame": 283,
+      "pauseAfter": 0.479
+    },
+    {
+      "index": 6,
+      "beat": "fruit",
+      "text": "except a few seconds of her time.",
+      "start": 9.927,
+      "end": 11.772,
+      "startFrame": 298,
+      "endFrame": 353,
+      "pauseAfter": 0.688
+    },
+    {
+      "index": 7,
+      "beat": "summer",
+      "text": "And every summer, I returned to that little station.",
+      "start": 12.46,
+      "end": 15.283,
+      "startFrame": 374,
+      "endFrame": 458,
+      "pauseAfter": 0.604
+    },
+    {
+      "index": 8,
+      "beat": "motivation",
+      "text": "Not for the journey.",
+      "start": 15.886,
+      "end": 16.788,
+      "startFrame": 477,
+      "endFrame": 504,
+      "pauseAfter": 0.389
+    },
+    {
+      "index": 9,
+      "beat": "motivation",
+      "text": "Not for the destination.",
+      "start": 17.177,
+      "end": 18.41,
+      "startFrame": 515,
+      "endFrame": 552,
+      "pauseAfter": 0.606
+    },
+    {
+      "index": 10,
+      "beat": "perhaps",
+      "text": "Perhaps…",
+      "start": 19.016,
+      "end": 19.562,
+      "startFrame": 570,
+      "endFrame": 587,
+      "pauseAfter": 0.319
+    },
+    {
+      "index": 11,
+      "beat": "perhaps",
+      "text": "just to see if the universe had left her there.",
+      "start": 19.881,
+      "end": 22.174,
+      "startFrame": 596,
+      "endFrame": 665,
+      "pauseAfter": 0.733
+    },
+    {
+      "index": 12,
+      "beat": "passing",
+      "text": "But some people are like passing trains.",
+      "start": 22.907,
+      "end": 25.113,
+      "startFrame": 687,
+      "endFrame": 753,
+      "pauseAfter": 0.467
+    },
+    {
+      "index": 13,
+      "beat": "passing",
+      "text": "You hear them coming,",
+      "start": 25.58,
+      "end": 26.497,
+      "startFrame": 767,
+      "endFrame": 795,
+      "pauseAfter": 0.347
+    },
+    {
+      "index": 14,
+      "beat": "passing",
+      "text": "you feel them leaving…",
+      "start": 26.845,
+      "end": 27.907,
+      "startFrame": 805,
+      "endFrame": 837,
+      "pauseAfter": 0.591
+    },
+    {
+      "index": 15,
+      "beat": "whatifs",
+      "text": "And before you can learn their name,",
+      "start": 28.497,
+      "end": 30.054,
+      "startFrame": 855,
+      "endFrame": 902,
+      "pauseAfter": 0.382
+    },
+    {
+      "index": 16,
+      "beat": "whatifs",
+      "text": "they become a lifetime of what ifs.",
+      "start": 30.436,
+      "end": 32.431,
+      "startFrame": 913,
+      "endFrame": 973,
+      "pauseAfter": 0.718
+    },
+    {
+      "index": 17,
+      "beat": "twist",
+      "text": "I never found her again.",
+      "start": 33.149,
+      "end": 34.403,
+      "startFrame": 994,
+      "endFrame": 1032,
+      "pauseAfter": 0.583
+    },
+    {
+      "index": 18,
+      "beat": "window",
+      "text": "But sometimes,",
+      "start": 34.985,
+      "end": 35.788,
+      "startFrame": 1050,
+      "endFrame": 1074,
+      "pauseAfter": 0.202
+    },
+    {
+      "index": 19,
+      "beat": "window",
+      "text": "when a train slows down at an unfamiliar station…",
+      "start": 35.99,
+      "end": 38.788,
+      "startFrame": 1080,
+      "endFrame": 1164,
+      "pauseAfter": 0.503
+    },
+    {
+      "index": 20,
+      "beat": "outro",
+      "text": "I still look outside.",
+      "start": 39.291,
+      "end": 40.516,
+      "startFrame": 1179,
+      "endFrame": 1215,
+      "pauseAfter": 0.605
+    },
+    {
+      "index": 21,
+      "beat": "outro",
+      "text": "Just in case.",
+      "start": 41.121,
+      "end": 41.911,
+      "startFrame": 1234,
+      "endFrame": 1257,
+      "pauseAfter": 0.198
+    }
+  ],
+  "words": [
+    {
+      "word": "Somewhere",
+      "start": 0.02,
+      "end": 0.701,
+      "startFrame": 1,
+      "endFrame": 21,
+      "beat": "hook"
+    },
+    {
+      "word": "between",
+      "start": 0.701,
+      "end": 1.231,
+      "startFrame": 21,
+      "endFrame": 37,
+      "beat": "hook"
+    },
+    {
+      "word": "two",
+      "start": 1.231,
+      "end": 1.459,
+      "startFrame": 37,
+      "endFrame": 44,
+      "beat": "hook"
+    },
+    {
+      "word": "stations",
+      "start": 1.459,
+      "end": 2.064,
+      "startFrame": 44,
+      "endFrame": 62,
+      "beat": "hook"
+    },
+    {
+      "word": "I",
+      "start": 2.655,
+      "end": 2.799,
+      "startFrame": 80,
+      "endFrame": 84,
+      "beat": "hook"
+    },
+    {
+      "word": "met",
+      "start": 2.799,
+      "end": 3.015,
+      "startFrame": 84,
+      "endFrame": 90,
+      "beat": "hook"
+    },
+    {
+      "word": "a",
+      "start": 3.015,
+      "end": 3.159,
+      "startFrame": 90,
+      "endFrame": 95,
+      "beat": "hook"
+    },
+    {
+      "word": "stranger",
+      "start": 3.159,
+      "end": 3.734,
+      "startFrame": 95,
+      "endFrame": 112,
+      "beat": "hook"
+    },
+    {
+      "word": "who",
+      "start": 3.915,
+      "end": 4.112,
+      "startFrame": 117,
+      "endFrame": 123,
+      "beat": "hook"
+    },
+    {
+      "word": "felt",
+      "start": 4.112,
+      "end": 4.374,
+      "startFrame": 123,
+      "endFrame": 131,
+      "beat": "hook"
+    },
+    {
+      "word": "strangely",
+      "start": 4.374,
+      "end": 4.963,
+      "startFrame": 131,
+      "endFrame": 149,
+      "beat": "hook"
+    },
+    {
+      "word": "like",
+      "start": 4.963,
+      "end": 5.225,
+      "startFrame": 149,
+      "endFrame": 157,
+      "beat": "hook"
+    },
+    {
+      "word": "a",
+      "start": 5.225,
+      "end": 5.356,
+      "startFrame": 157,
+      "endFrame": 161,
+      "beat": "hook"
+    },
+    {
+      "word": "memory.",
+      "start": 5.356,
+      "end": 5.748,
+      "startFrame": 161,
+      "endFrame": 172,
+      "beat": "hook"
+    },
+    {
+      "word": "She",
+      "start": 6.442,
+      "end": 6.666,
+      "startFrame": 193,
+      "endFrame": 200,
+      "beat": "fruit"
+    },
+    {
+      "word": "sold",
+      "start": 6.666,
+      "end": 6.963,
+      "startFrame": 200,
+      "endFrame": 209,
+      "beat": "fruit"
+    },
+    {
+      "word": "baskets",
+      "start": 6.963,
+      "end": 7.484,
+      "startFrame": 209,
+      "endFrame": 225,
+      "beat": "fruit"
+    },
+    {
+      "word": "of",
+      "start": 7.484,
+      "end": 7.633,
+      "startFrame": 225,
+      "endFrame": 229,
+      "beat": "fruit"
+    },
+    {
+      "word": "fruit.",
+      "start": 7.633,
+      "end": 8.005,
+      "startFrame": 229,
+      "endFrame": 240,
+      "beat": "fruit"
+    },
+    {
+      "word": "I",
+      "start": 8.667,
+      "end": 8.771,
+      "startFrame": 260,
+      "endFrame": 263,
+      "beat": "fruit"
+    },
+    {
+      "word": "bought",
+      "start": 8.771,
+      "end": 9.083,
+      "startFrame": 263,
+      "endFrame": 272,
+      "beat": "fruit"
+    },
+    {
+      "word": "nothing",
+      "start": 9.083,
+      "end": 9.448,
+      "startFrame": 272,
+      "endFrame": 283,
+      "beat": "fruit"
+    },
+    {
+      "word": "except",
+      "start": 9.927,
+      "end": 10.337,
+      "startFrame": 298,
+      "endFrame": 310,
+      "beat": "fruit"
+    },
+    {
+      "word": "a",
+      "start": 10.337,
+      "end": 10.474,
+      "startFrame": 310,
+      "endFrame": 314,
+      "beat": "fruit"
+    },
+    {
+      "word": "few",
+      "start": 10.474,
+      "end": 10.679,
+      "startFrame": 314,
+      "endFrame": 320,
+      "beat": "fruit"
+    },
+    {
+      "word": "seconds",
+      "start": 10.679,
+      "end": 11.157,
+      "startFrame": 320,
+      "endFrame": 335,
+      "beat": "fruit"
+    },
+    {
+      "word": "of",
+      "start": 11.157,
+      "end": 11.294,
+      "startFrame": 335,
+      "endFrame": 339,
+      "beat": "fruit"
+    },
+    {
+      "word": "her",
+      "start": 11.294,
+      "end": 11.499,
+      "startFrame": 339,
+      "endFrame": 345,
+      "beat": "fruit"
+    },
+    {
+      "word": "time.",
+      "start": 11.499,
+      "end": 11.772,
+      "startFrame": 345,
+      "endFrame": 353,
+      "beat": "fruit"
+    },
+    {
+      "word": "And",
+      "start": 12.46,
+      "end": 12.657,
+      "startFrame": 374,
+      "endFrame": 380,
+      "beat": "summer"
+    },
+    {
+      "word": "every",
+      "start": 12.657,
+      "end": 12.985,
+      "startFrame": 380,
+      "endFrame": 390,
+      "beat": "summer"
+    },
+    {
+      "word": "summer,",
+      "start": 12.985,
+      "end": 13.379,
+      "startFrame": 390,
+      "endFrame": 401,
+      "beat": "summer"
+    },
+    {
+      "word": "I",
+      "start": 13.379,
+      "end": 13.51,
+      "startFrame": 401,
+      "endFrame": 405,
+      "beat": "summer"
+    },
+    {
+      "word": "returned",
+      "start": 13.51,
+      "end": 14.035,
+      "startFrame": 405,
+      "endFrame": 421,
+      "beat": "summer"
+    },
+    {
+      "word": "to",
+      "start": 14.035,
+      "end": 14.167,
+      "startFrame": 421,
+      "endFrame": 425,
+      "beat": "summer"
+    },
+    {
+      "word": "that",
+      "start": 14.167,
+      "end": 14.429,
+      "startFrame": 425,
+      "endFrame": 433,
+      "beat": "summer"
+    },
+    {
+      "word": "little",
+      "start": 14.429,
+      "end": 14.823,
+      "startFrame": 433,
+      "endFrame": 445,
+      "beat": "summer"
+    },
+    {
+      "word": "station.",
+      "start": 14.823,
+      "end": 15.283,
+      "startFrame": 445,
+      "endFrame": 458,
+      "beat": "summer"
+    },
+    {
+      "word": "Not",
+      "start": 15.886,
+      "end": 16.055,
+      "startFrame": 477,
+      "endFrame": 482,
+      "beat": "motivation"
+    },
+    {
+      "word": "for",
+      "start": 16.055,
+      "end": 16.225,
+      "startFrame": 482,
+      "endFrame": 487,
+      "beat": "motivation"
+    },
+    {
+      "word": "the",
+      "start": 16.225,
+      "end": 16.394,
+      "startFrame": 487,
+      "endFrame": 492,
+      "beat": "motivation"
+    },
+    {
+      "word": "journey.",
+      "start": 16.394,
+      "end": 16.788,
+      "startFrame": 492,
+      "endFrame": 504,
+      "beat": "motivation"
+    },
+    {
+      "word": "Not",
+      "start": 17.177,
+      "end": 17.362,
+      "startFrame": 515,
+      "endFrame": 521,
+      "beat": "motivation"
+    },
+    {
+      "word": "for",
+      "start": 17.362,
+      "end": 17.547,
+      "startFrame": 521,
+      "endFrame": 526,
+      "beat": "motivation"
+    },
+    {
+      "word": "the",
+      "start": 17.547,
+      "end": 17.732,
+      "startFrame": 526,
+      "endFrame": 532,
+      "beat": "motivation"
+    },
+    {
+      "word": "destination.",
+      "start": 17.732,
+      "end": 18.41,
+      "startFrame": 532,
+      "endFrame": 552,
+      "beat": "motivation"
+    },
+    {
+      "word": "Perhaps",
+      "start": 19.016,
+      "end": 19.562,
+      "startFrame": 570,
+      "endFrame": 587,
+      "beat": "perhaps"
+    },
+    {
+      "word": "just",
+      "start": 19.881,
+      "end": 20.129,
+      "startFrame": 596,
+      "endFrame": 604,
+      "beat": "perhaps"
+    },
+    {
+      "word": "to",
+      "start": 20.129,
+      "end": 20.253,
+      "startFrame": 604,
+      "endFrame": 608,
+      "beat": "perhaps"
+    },
+    {
+      "word": "see",
+      "start": 20.253,
+      "end": 20.439,
+      "startFrame": 608,
+      "endFrame": 613,
+      "beat": "perhaps"
+    },
+    {
+      "word": "if",
+      "start": 20.439,
+      "end": 20.563,
+      "startFrame": 613,
+      "endFrame": 617,
+      "beat": "perhaps"
+    },
+    {
+      "word": "the",
+      "start": 20.563,
+      "end": 20.749,
+      "startFrame": 617,
+      "endFrame": 622,
+      "beat": "perhaps"
+    },
+    {
+      "word": "universe",
+      "start": 20.749,
+      "end": 21.245,
+      "startFrame": 622,
+      "endFrame": 637,
+      "beat": "perhaps"
+    },
+    {
+      "word": "had",
+      "start": 21.245,
+      "end": 21.43,
+      "startFrame": 637,
+      "endFrame": 643,
+      "beat": "perhaps"
+    },
+    {
+      "word": "left",
+      "start": 21.43,
+      "end": 21.678,
+      "startFrame": 643,
+      "endFrame": 650,
+      "beat": "perhaps"
+    },
+    {
+      "word": "her",
+      "start": 21.678,
+      "end": 21.864,
+      "startFrame": 650,
+      "endFrame": 656,
+      "beat": "perhaps"
+    },
+    {
+      "word": "there.",
+      "start": 21.864,
+      "end": 22.174,
+      "startFrame": 656,
+      "endFrame": 665,
+      "beat": "perhaps"
+    },
+    {
+      "word": "But",
+      "start": 22.907,
+      "end": 23.108,
+      "startFrame": 687,
+      "endFrame": 693,
+      "beat": "passing"
+    },
+    {
+      "word": "some",
+      "start": 23.108,
+      "end": 23.375,
+      "startFrame": 693,
+      "endFrame": 701,
+      "beat": "passing"
+    },
+    {
+      "word": "people",
+      "start": 23.375,
+      "end": 23.776,
+      "startFrame": 701,
+      "endFrame": 713,
+      "beat": "passing"
+    },
+    {
+      "word": "are",
+      "start": 23.776,
+      "end": 23.977,
+      "startFrame": 713,
+      "endFrame": 719,
+      "beat": "passing"
+    },
+    {
+      "word": "like",
+      "start": 23.977,
+      "end": 24.244,
+      "startFrame": 719,
+      "endFrame": 727,
+      "beat": "passing"
+    },
+    {
+      "word": "passing",
+      "start": 24.244,
+      "end": 24.712,
+      "startFrame": 727,
+      "endFrame": 741,
+      "beat": "passing"
+    },
+    {
+      "word": "trains.",
+      "start": 24.712,
+      "end": 25.113,
+      "startFrame": 741,
+      "endFrame": 753,
+      "beat": "passing"
+    },
+    {
+      "word": "You",
+      "start": 25.58,
+      "end": 25.742,
+      "startFrame": 767,
+      "endFrame": 772,
+      "beat": "passing"
+    },
+    {
+      "word": "hear",
+      "start": 25.742,
+      "end": 25.958,
+      "startFrame": 772,
+      "endFrame": 779,
+      "beat": "passing"
+    },
+    {
+      "word": "them",
+      "start": 25.958,
+      "end": 26.174,
+      "startFrame": 779,
+      "endFrame": 785,
+      "beat": "passing"
+    },
+    {
+      "word": "coming,",
+      "start": 26.174,
+      "end": 26.497,
+      "startFrame": 785,
+      "endFrame": 795,
+      "beat": "passing"
+    },
+    {
+      "word": "you",
+      "start": 26.845,
+      "end": 27.022,
+      "startFrame": 805,
+      "endFrame": 811,
+      "beat": "passing"
+    },
+    {
+      "word": "feel",
+      "start": 27.022,
+      "end": 27.258,
+      "startFrame": 811,
+      "endFrame": 818,
+      "beat": "passing"
+    },
+    {
+      "word": "them",
+      "start": 27.258,
+      "end": 27.494,
+      "startFrame": 818,
+      "endFrame": 825,
+      "beat": "passing"
+    },
+    {
+      "word": "leaving",
+      "start": 27.494,
+      "end": 27.907,
+      "startFrame": 825,
+      "endFrame": 837,
+      "beat": "passing"
+    },
+    {
+      "word": "And",
+      "start": 28.497,
+      "end": 28.658,
+      "startFrame": 855,
+      "endFrame": 860,
+      "beat": "whatifs"
+    },
+    {
+      "word": "before",
+      "start": 28.658,
+      "end": 28.981,
+      "startFrame": 860,
+      "endFrame": 869,
+      "beat": "whatifs"
+    },
+    {
+      "word": "you",
+      "start": 28.981,
+      "end": 29.142,
+      "startFrame": 869,
+      "endFrame": 874,
+      "beat": "whatifs"
+    },
+    {
+      "word": "can",
+      "start": 29.142,
+      "end": 29.303,
+      "startFrame": 874,
+      "endFrame": 879,
+      "beat": "whatifs"
+    },
+    {
+      "word": "learn",
+      "start": 29.303,
+      "end": 29.571,
+      "startFrame": 879,
+      "endFrame": 887,
+      "beat": "whatifs"
+    },
+    {
+      "word": "their",
+      "start": 29.571,
+      "end": 29.839,
+      "startFrame": 887,
+      "endFrame": 895,
+      "beat": "whatifs"
+    },
+    {
+      "word": "name,",
+      "start": 29.839,
+      "end": 30.054,
+      "startFrame": 895,
+      "endFrame": 902,
+      "beat": "whatifs"
+    },
+    {
+      "word": "they",
+      "start": 30.436,
+      "end": 30.711,
+      "startFrame": 913,
+      "endFrame": 921,
+      "beat": "whatifs"
+    },
+    {
+      "word": "become",
+      "start": 30.711,
+      "end": 31.124,
+      "startFrame": 921,
+      "endFrame": 934,
+      "beat": "whatifs"
+    },
+    {
+      "word": "a",
+      "start": 31.124,
+      "end": 31.261,
+      "startFrame": 934,
+      "endFrame": 938,
+      "beat": "whatifs"
+    },
+    {
+      "word": "lifetime",
+      "start": 31.261,
+      "end": 31.812,
+      "startFrame": 938,
+      "endFrame": 954,
+      "beat": "whatifs"
+    },
+    {
+      "word": "of",
+      "start": 31.812,
+      "end": 31.949,
+      "startFrame": 954,
+      "endFrame": 958,
+      "beat": "whatifs"
+    },
+    {
+      "word": "what",
+      "start": 31.949,
+      "end": 32.225,
+      "startFrame": 958,
+      "endFrame": 967,
+      "beat": "whatifs"
+    },
+    {
+      "word": "ifs.",
+      "start": 32.225,
+      "end": 32.431,
+      "startFrame": 967,
+      "endFrame": 973,
+      "beat": "whatifs"
+    },
+    {
+      "word": "I",
+      "start": 33.149,
+      "end": 33.274,
+      "startFrame": 994,
+      "endFrame": 998,
+      "beat": "twist"
+    },
+    {
+      "word": "never",
+      "start": 33.274,
+      "end": 33.587,
+      "startFrame": 998,
+      "endFrame": 1008,
+      "beat": "twist"
+    },
+    {
+      "word": "found",
+      "start": 33.587,
+      "end": 33.901,
+      "startFrame": 1008,
+      "endFrame": 1017,
+      "beat": "twist"
+    },
+    {
+      "word": "her",
+      "start": 33.901,
+      "end": 34.089,
+      "startFrame": 1017,
+      "endFrame": 1023,
+      "beat": "twist"
+    },
+    {
+      "word": "again.",
+      "start": 34.089,
+      "end": 34.403,
+      "startFrame": 1023,
+      "endFrame": 1032,
+      "beat": "twist"
+    },
+    {
+      "word": "But",
+      "start": 34.985,
+      "end": 35.186,
+      "startFrame": 1050,
+      "endFrame": 1056,
+      "beat": "window"
+    },
+    {
+      "word": "sometimes,",
+      "start": 35.186,
+      "end": 35.788,
+      "startFrame": 1056,
+      "endFrame": 1074,
+      "beat": "window"
+    },
+    {
+      "word": "when",
+      "start": 35.99,
+      "end": 36.263,
+      "startFrame": 1080,
+      "endFrame": 1088,
+      "beat": "window"
+    },
+    {
+      "word": "a",
+      "start": 36.263,
+      "end": 36.399,
+      "startFrame": 1088,
+      "endFrame": 1092,
+      "beat": "window"
+    },
+    {
+      "word": "train",
+      "start": 36.399,
+      "end": 36.741,
+      "startFrame": 1092,
+      "endFrame": 1102,
+      "beat": "window"
+    },
+    {
+      "word": "slows",
+      "start": 36.741,
+      "end": 37.082,
+      "startFrame": 1102,
+      "endFrame": 1112,
+      "beat": "window"
+    },
+    {
+      "word": "down",
+      "start": 37.082,
+      "end": 37.355,
+      "startFrame": 1112,
+      "endFrame": 1121,
+      "beat": "window"
+    },
+    {
+      "word": "at",
+      "start": 37.355,
+      "end": 37.491,
+      "startFrame": 1121,
+      "endFrame": 1125,
+      "beat": "window"
+    },
+    {
+      "word": "an",
+      "start": 37.491,
+      "end": 37.628,
+      "startFrame": 1125,
+      "endFrame": 1129,
+      "beat": "window"
+    },
+    {
+      "word": "unfamiliar",
+      "start": 37.628,
+      "end": 38.31,
+      "startFrame": 1129,
+      "endFrame": 1149,
+      "beat": "window"
+    },
+    {
+      "word": "station",
+      "start": 38.31,
+      "end": 38.788,
+      "startFrame": 1149,
+      "endFrame": 1164,
+      "beat": "window"
+    },
+    {
+      "word": "I",
+      "start": 39.291,
+      "end": 39.427,
+      "startFrame": 1179,
+      "endFrame": 1183,
+      "beat": "outro"
+    },
+    {
+      "word": "still",
+      "start": 39.427,
+      "end": 39.767,
+      "startFrame": 1183,
+      "endFrame": 1193,
+      "beat": "outro"
+    },
+    {
+      "word": "look",
+      "start": 39.767,
+      "end": 40.04,
+      "startFrame": 1193,
+      "endFrame": 1201,
+      "beat": "outro"
+    },
+    {
+      "word": "outside.",
+      "start": 40.04,
+      "end": 40.516,
+      "startFrame": 1201,
+      "endFrame": 1215,
+      "beat": "outro"
+    },
+    {
+      "word": "Just",
+      "start": 41.121,
+      "end": 41.437,
+      "startFrame": 1234,
+      "endFrame": 1243,
+      "beat": "outro"
+    },
+    {
+      "word": "in",
+      "start": 41.437,
+      "end": 41.595,
+      "startFrame": 1243,
+      "endFrame": 1248,
+      "beat": "outro"
+    },
+    {
+      "word": "case.",
+      "start": 41.595,
+      "end": 41.911,
+      "startFrame": 1248,
+      "endFrame": 1257,
+      "beat": "outro"
+    }
+  ]
+}

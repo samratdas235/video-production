@@ -1,0 +1,9 @@
+node_modules/
+out/
+backup/
+.remotion/
+.remotion-tmp/
+*.mp4
+*.wav
+__pycache__/
+*.pyc

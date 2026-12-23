@@ -1,0 +1,18 @@
+[submodule "skills/anthropics-skills"]
+	path = skills/anthropics-skills
+	url = https://github.com/anthropics/skills.git
+[submodule "skills/cinematic-skills"]
+	path = skills/cinematic-skills
+	url = https://github.com/AustinZ21/cinematic-skills.git
+[submodule "skills/claude-animated-shorts"]
+	path = skills/claude-animated-shorts
+	url = https://github.com/mromidev/claude-animated-shorts.git
+[submodule "skills/claude-video"]
+	path = skills/claude-video
+	url = https://github.com/bradautomates/claude-video.git
+[submodule "skills/rea-video"]
+	path = skills/rea-video
+	url = https://github.com/JuneYaooo/rea-video.git
+[submodule "skills/threejs-skills"]
+	path = skills/threejs-skills
+	url = https://github.com/CloudAI-X/threejs-skills.git
