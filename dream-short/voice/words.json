@@ -1,0 +1,319 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "fps": 30,
+  "duration": 21.38,
+  "totalFrames": 641,
+  "silenceDrop": {
+    "start": 13.079,
+    "end": 13.819,
+    "startFrame": 392,
+    "endFrame": 415
+  },
+  "beats": {
+    "found": {
+      "start": 0.55,
+      "end": 1.732,
+      "pad_end": 2.092
+    },
+    "never": {
+      "start": 2.092,
+      "end": 3.792,
+      "pad_end": 4.513
+    },
+    "perhaps": {
+      "start": 4.513,
+      "end": 6.542,
+      "pad_end": 7.022
+    },
+    "dream": {
+      "start": 7.022,
+      "end": 8.486,
+      "pad_end": 9.346
+    },
+    "tomorrow": {
+      "start": 9.346,
+      "end": 10.948,
+      "pad_end": 11.368
+    },
+    "stars": {
+      "start": 11.368,
+      "end": 13.019,
+      "pad_end": 13.839
+    },
+    "happened": {
+      "start": 13.839,
+      "end": 14.656,
+      "pad_end": 15.516
+    },
+    "while": {
+      "start": 15.516,
+      "end": 16.896,
+      "pad_end": 17.396
+    },
+    "home": {
+      "start": 17.396,
+      "end": 19.23,
+      "pad_end": 21.38
+    }
+  },
+  "words": [
+    {
+      "w": "I",
+      "s": 0.55,
+      "e": 0.603,
+      "beat": "found"
+    },
+    {
+      "w": "think",
+      "s": 0.618,
+      "e": 0.836,
+      "beat": "found"
+    },
+    {
+      "w": "I",
+      "s": 0.85,
+      "e": 0.908,
+      "beat": "found"
+    },
+    {
+      "w": "found",
+      "s": 0.923,
+      "e": 1.315,
+      "beat": "found"
+    },
+    {
+      "w": "you",
+      "s": 1.33,
+      "e": 1.548,
+      "beat": "found"
+    },
+    {
+      "w": "in",
+      "s": 2.092,
+      "e": 2.142,
+      "beat": "never"
+    },
+    {
+      "w": "a",
+      "s": 2.158,
+      "e": 2.219,
+      "beat": "never"
+    },
+    {
+      "w": "place",
+      "s": 2.234,
+      "e": 2.645,
+      "beat": "never"
+    },
+    {
+      "w": "I",
+      "s": 2.661,
+      "e": 2.711,
+      "beat": "never"
+    },
+    {
+      "w": "had",
+      "s": 2.722,
+      "e": 2.905,
+      "beat": "never"
+    },
+    {
+      "w": "never",
+      "s": 2.92,
+      "e": 3.255,
+      "beat": "never"
+    },
+    {
+      "w": "been",
+      "s": 3.27,
+      "e": 3.606,
+      "beat": "never"
+    },
+    {
+      "w": "Perhaps",
+      "s": 4.513,
+      "e": 5.031,
+      "beat": "perhaps"
+    },
+    {
+      "w": "we",
+      "s": 5.194,
+      "e": 5.328,
+      "beat": "perhaps"
+    },
+    {
+      "w": "were",
+      "s": 5.343,
+      "e": 5.522,
+      "beat": "perhaps"
+    },
+    {
+      "w": "always",
+      "s": 5.537,
+      "e": 5.998,
+      "beat": "perhaps"
+    },
+    {
+      "w": "there",
+      "s": 6.013,
+      "e": 6.385,
+      "beat": "perhaps"
+    },
+    {
+      "w": "in",
+      "s": 7.022,
+      "e": 7.117,
+      "beat": "dream"
+    },
+    {
+      "w": "some",
+      "s": 7.132,
+      "e": 7.32,
+      "beat": "dream"
+    },
+    {
+      "w": "unfinished",
+      "s": 7.336,
+      "e": 7.836,
+      "beat": "dream"
+    },
+    {
+      "w": "dream",
+      "s": 7.851,
+      "e": 8.289,
+      "beat": "dream"
+    },
+    {
+      "w": "And",
+      "s": 9.346,
+      "e": 9.448,
+      "beat": "tomorrow"
+    },
+    {
+      "w": "if",
+      "s": 9.463,
+      "e": 9.537,
+      "beat": "tomorrow"
+    },
+    {
+      "w": "tomorrow",
+      "s": 9.552,
+      "e": 9.969,
+      "beat": "tomorrow"
+    },
+    {
+      "w": "forgets",
+      "s": 9.984,
+      "e": 10.415,
+      "beat": "tomorrow"
+    },
+    {
+      "w": "us",
+      "s": 10.43,
+      "e": 10.743,
+      "beat": "tomorrow"
+    },
+    {
+      "w": "I",
+      "s": 11.368,
+      "e": 11.425,
+      "beat": "stars"
+    },
+    {
+      "w": "hope",
+      "s": 11.44,
+      "e": 11.714,
+      "beat": "stars"
+    },
+    {
+      "w": "the",
+      "s": 11.73,
+      "e": 11.821,
+      "beat": "stars"
+    },
+    {
+      "w": "stars",
+      "s": 11.836,
+      "e": 12.263,
+      "beat": "stars"
+    },
+    {
+      "w": "remember",
+      "s": 12.278,
+      "e": 12.842,
+      "beat": "stars"
+    },
+    {
+      "w": "we",
+      "s": 13.839,
+      "e": 13.936,
+      "beat": "happened"
+    },
+    {
+      "w": "happened",
+      "s": 13.953,
+      "e": 14.479,
+      "beat": "happened"
+    },
+    {
+      "w": "And",
+      "s": 15.516,
+      "e": 15.589,
+      "beat": "while"
+    },
+    {
+      "w": "for",
+      "s": 15.604,
+      "e": 15.818,
+      "beat": "while"
+    },
+    {
+      "w": "a",
+      "s": 15.833,
+      "e": 15.894,
+      "beat": "while"
+    },
+    {
+      "w": "little",
+      "s": 15.909,
+      "e": 16.229,
+      "beat": "while"
+    },
+    {
+      "w": "while",
+      "s": 16.245,
+      "e": 16.717,
+      "beat": "while"
+    },
+    {
+      "w": "the",
+      "s": 17.396,
+      "e": 17.452,
+      "beat": "home"
+    },
+    {
+      "w": "universe",
+      "s": 17.468,
+      "e": 18.125,
+      "beat": "home"
+    },
+    {
+      "w": "felt",
+      "s": 18.141,
+      "e": 18.413,
+      "beat": "home"
+    },
+    {
+      "w": "like",
+      "s": 18.429,
+      "e": 18.638,
+      "beat": "home"
+    },
+    {
+      "w": "home",
+      "s": 18.654,
+      "e": 19.038,
+      "beat": "home"
+    }
+  ]
+}
