@@ -1,0 +1,240 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "fps": 30,
+  "duration": 15.0,
+  "totalFrames": 450,
+  "silenceDrop": {
+    "start": 8.155,
+    "end": 8.765,
+    "startFrame": 245,
+    "endFrame": 263
+  },
+  "beats": {
+    "heart": {
+      "start": 0.45,
+      "end": 4.034,
+      "pad_end": 4.534
+    },
+    "sky": {
+      "start": 4.534,
+      "end": 8.105,
+      "pad_end": 8.785
+    },
+    "peace": {
+      "start": 8.785,
+      "end": 10.502,
+      "pad_end": 10.862
+    },
+    "breathe": {
+      "start": 10.862,
+      "end": 12.971,
+      "pad_end": 14.121
+    }
+  },
+  "words": [
+    {
+      "w": "Some",
+      "s": 0.45,
+      "e": 0.718,
+      "beat": "heart"
+    },
+    {
+      "w": "days",
+      "s": 0.732,
+      "e": 1.144,
+      "beat": "heart"
+    },
+    {
+      "w": "life",
+      "s": 1.329,
+      "e": 1.641,
+      "beat": "heart"
+    },
+    {
+      "w": "asks",
+      "s": 1.655,
+      "e": 2.067,
+      "beat": "heart"
+    },
+    {
+      "w": "too",
+      "s": 2.082,
+      "e": 2.295,
+      "beat": "heart"
+    },
+    {
+      "w": "much",
+      "s": 2.309,
+      "e": 2.564,
+      "beat": "heart"
+    },
+    {
+      "w": "of",
+      "s": 2.579,
+      "e": 2.664,
+      "beat": "heart"
+    },
+    {
+      "w": "a",
+      "s": 2.678,
+      "e": 2.735,
+      "beat": "heart"
+    },
+    {
+      "w": "fragile",
+      "s": 2.749,
+      "e": 3.388,
+      "beat": "heart"
+    },
+    {
+      "w": "heart",
+      "s": 3.403,
+      "e": 3.956,
+      "beat": "heart"
+    },
+    {
+      "w": "So",
+      "s": 4.534,
+      "e": 4.7,
+      "beat": "sky"
+    },
+    {
+      "w": "sit",
+      "s": 4.715,
+      "e": 5.005,
+      "beat": "sky"
+    },
+    {
+      "w": "quietly",
+      "s": 5.02,
+      "e": 5.587,
+      "beat": "sky"
+    },
+    {
+      "w": "let",
+      "s": 5.892,
+      "e": 6.096,
+      "beat": "sky"
+    },
+    {
+      "w": "the",
+      "s": 6.11,
+      "e": 6.226,
+      "beat": "sky"
+    },
+    {
+      "w": "sky",
+      "s": 6.241,
+      "e": 6.662,
+      "beat": "sky"
+    },
+    {
+      "w": "hold",
+      "s": 6.677,
+      "e": 7.04,
+      "beat": "sky"
+    },
+    {
+      "w": "you",
+      "s": 7.055,
+      "e": 7.2,
+      "beat": "sky"
+    },
+    {
+      "w": "for",
+      "s": 7.215,
+      "e": 7.389,
+      "beat": "sky"
+    },
+    {
+      "w": "a",
+      "s": 7.404,
+      "e": 7.462,
+      "beat": "sky"
+    },
+    {
+      "w": "while",
+      "s": 7.476,
+      "e": 8.072,
+      "beat": "sky"
+    },
+    {
+      "w": "Peace",
+      "s": 8.785,
+      "e": 9.026,
+      "beat": "peace"
+    },
+    {
+      "w": "was",
+      "s": 9.041,
+      "e": 9.23,
+      "beat": "peace"
+    },
+    {
+      "w": "never",
+      "s": 9.244,
+      "e": 9.55,
+      "beat": "peace"
+    },
+    {
+      "w": "far",
+      "s": 9.564,
+      "e": 9.869,
+      "beat": "peace"
+    },
+    {
+      "w": "away",
+      "s": 9.884,
+      "e": 10.451,
+      "beat": "peace"
+    },
+    {
+      "w": "it",
+      "s": 10.862,
+      "e": 10.902,
+      "beat": "breathe"
+    },
+    {
+      "w": "was",
+      "s": 10.912,
+      "e": 11.076,
+      "beat": "breathe"
+    },
+    {
+      "w": "just",
+      "s": 11.091,
+      "e": 11.359,
+      "beat": "breathe"
+    },
+    {
+      "w": "waiting",
+      "s": 11.374,
+      "e": 11.79,
+      "beat": "breathe"
+    },
+    {
+      "w": "for",
+      "s": 11.805,
+      "e": 11.909,
+      "beat": "breathe"
+    },
+    {
+      "w": "you",
+      "s": 11.924,
+      "e": 12.118,
+      "beat": "breathe"
+    },
+    {
+      "w": "to",
+      "s": 12.133,
+      "e": 12.281,
+      "beat": "breathe"
+    },
+    {
+      "w": "breathe",
+      "s": 12.296,
+      "e": 12.877,
+      "beat": "breathe"
+    }
+  ]
+}
